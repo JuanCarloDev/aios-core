@@ -1,6 +1,6 @@
 metadata:
   version: 1.0.0
-  lastUpdated: '2026-02-12T13:07:01.327Z'
+  lastUpdated: '2026-05-23T18:45:35.143Z'
   entityCount: 487
   checksumAlgorithm: sha256
 entities:
@@ -8251,23 +8251,18 @@ entities:
     core-config:
       path: .aios-core/core-config.yaml
       type: module
-      purpose: Core MCPs - no API keys required
+      purpose: Entity at .aios-core/core-config.yaml
       keywords:
         - core
         - config
-        - memory
-        - intelligence
-        - system
-        - (epic
-        - mis)
       usedBy: []
       dependencies: []
       adaptability:
         score: 0.4
         constraints: []
         extensionPoints: []
-      checksum: sha256:8e1d03a482b820a6a23d5821fae9e23fcb13cb70c95daec388e2e03d3283861f
-      lastVerified: '2026-02-09T16:42:28.275Z'
+      checksum: sha256:07e323e53eefad4ce1e1c1a105b88b018a03cb015d3a66a1ceef15288c495b19
+      lastVerified: '2026-05-23T18:45:35.142Z'
     active-modules.verify:
       path: .aios-core/core/memory/__tests__/active-modules.verify.js
       type: module
